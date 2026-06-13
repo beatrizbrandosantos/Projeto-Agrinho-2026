@@ -1,1 +1,2 @@
 # Projeto-Agrinho-2026
+Com o objetivo de criar um site simples, utilizei a IA Google Gemini, Utilizando o seguint prompt: "estou fazendo um projeto para op agrinho 2026 (programação), me ajude a criar um código simples e organizado separando HTML, CSS e JS". Logo, fui para o Github me cadastrei, e criei meu relatório. Fui para o Vscode.dev e copiei os comandos de acordo como o Gemini, assim, concluindo meu projeto. 
